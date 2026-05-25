@@ -1,4 +1,4 @@
-# 🏙️ Citizen Complaint Management System (CCMS)
+<img width="1916" height="1046" alt="Screenshot 2026-05-25 155809" src="https://github.com/user-attachments/assets/a9114137-bfe1-4a31-a2b0-b03a1255d408" /># 🏙️ Citizen Complaint Management System (CCMS)
 
 A **Smart City Analytics Platform** for Delhi — citizens can report civic issues, and administrators can monitor, analyze, and resolve them using real environmental sensor data.
 
@@ -193,7 +193,19 @@ The raw dataset (`data/raw/`) contains real-world environmental readings for **1
 
 ## 📸 Dashboard Screenshots
 
-> *(Add screenshots here after running the app)*
+> <img width="1918" height="1040" alt="Screenshot 2026-05-25 155721" src="https://github.com/user-attachments/assets/c9dcfe95-f935-43c3-a6f3-b3be1b3ed9f7" />
+
+> <img width="1911" height="995" alt="Screenshot 2026-05-25 155742" src="https://github.com/user-attachments/assets/7e7e1355-f989-4eb8-8742-8837427b8b60" />
+
+  <img width="1916" height="1046" alt="Screenshot 2026-05-25 155809" src="https://github.com/user-attachments/assets/367babf8-35b6-4544-b420-51f4dba11fed" />
+
+  <img width="1912" height="1037" alt="Screenshot 2026-05-25 155912" src="https://github.com/user-attachments/assets/242a412d-d0ed-4359-a3ec-a118246c4539" />
+
+  <img width="1919" height="1032" alt="Screenshot 2026-05-25 155937" src="https://github.com/user-attachments/assets/b7ba9073-707d-4f79-bb8a-8ebefa493f93" />
+
+<img width="1918" height="1039" alt="Screenshot 2026-05-25 160023" src="https://github.com/user-attachments/assets/8e2f624b-fb07-455d-82b6-b074b6ca14b5" />
+
+<img width="1910" height="1041" alt="Screenshot 2026-05-25 160038" src="https://github.com/user-attachments/assets/3f06f038-be17-4058-bc29-e30f3d3a6007" />
 
 ---
 
