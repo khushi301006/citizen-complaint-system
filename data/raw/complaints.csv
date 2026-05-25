@@ -1,0 +1,124 @@
+complaint_id,citizen_name,category,description,area,latitude,longitude,priority,status,date_reported
+CMP001,Anil Kumar,Garbage Overflow,"Garbage not collected for 5 days, overflowing near residential area",North Delhi,28.713762,77.092296,Medium,Resolved,2024-05-24
+CMP002,Rahul Sharma,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,New Delhi,28.610777,77.190192,Medium,Resolved,2024-06-08
+CMP003,Ananya Bose,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,Gurugram Border,28.486781,77.087968,Low,In Progress,2024-06-23
+CMP004,Rekha Gupta,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,Dwarka,28.583215,77.034613,High,Pending,2024-06-23
+CMP005,Suman Reddy,Water Leakage,Borewell water contaminated with sewage affecting residents,New Delhi,28.604481,77.190738,Low,In Progress,2024-07-08
+CMP006,Sanjay Kulkarni,Traffic Issues,No zebra crossing near school zone endangering students,Rohini,28.712252,77.118127,Low,Resolved,2024-07-08
+CMP007,Ravi Shankar,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,South Delhi,28.478033,77.247216,Low,Resolved,2024-07-08
+CMP008,Suman Reddy,Broken Streetlights,Streetlight pole leaning dangerously after storm damage,Noida Border,28.588727,77.311293,High,In Progress,2024-07-23
+CMP009,Suresh Kumar,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,South Delhi,28.500565,77.244946,Low,Resolved,2024-07-23
+CMP010,Ravi Shankar,Potholes,Multiple potholes appeared after rain making road dangerous,Gurugram Border,28.478785,77.082971,Low,Resolved,2024-07-23
+CMP011,Suman Reddy,Broken Streetlights,Entire street dark at night due to non-functional streetlights,South Delhi,28.484639,77.275816,Medium,Resolved,2024-08-07
+CMP012,Balu Naidu,Traffic Issues,Speed breakers needed near school and hospital areas,Noida Border,28.569015,77.302285,Medium,In Progress,2024-08-07
+CMP013,Amit Verma,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,Rohini,28.745013,77.122376,Low,Resolved,2024-08-07
+CMP014,Ravi Shankar,Water Leakage,Borewell water contaminated with sewage affecting residents,South Delhi,28.482314,77.244499,Low,Pending,2024-08-22
+CMP015,Suresh Kumar,Potholes,Large pothole on main road causing accidents and damaging vehicles,Gurugram Border,28.480057,77.092129,Medium,Resolved,2024-09-06
+CMP016,Anil Kumar,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",Dwarka,28.576562,77.043391,Medium,Resolved,2024-09-06
+CMP017,Lakshmi Devi,Traffic Issues,Traffic signal not working at major junction causing accidents,Central Delhi,28.668776,77.227778,Medium,Resolved,2024-09-06
+CMP018,Suman Reddy,Garbage Overflow,Overflowing garbage near hospital creating sanitation issues,Gurugram Border,28.494359,77.076114,High,Resolved,2024-09-06
+CMP019,Balu Naidu,Broken Streetlights,Streetlight pole leaning dangerously after storm damage,New Delhi,28.606866,77.189779,High,In Progress,2024-09-21
+CMP020,Geetha Nair,Traffic Issues,Massive congestion near flyover daily during peak hours,South Delhi,28.505476,77.270741,Low,In Progress,2024-10-06
+CMP021,Sanjay Kulkarni,Garbage Overflow,Overflowing garbage near hospital creating sanitation issues,Central Delhi,28.651007,77.221564,High,Resolved,2024-10-21
+CMP022,Meena Joshi,Broken Streetlights,Park lights not working for a month causing safety concerns,West Delhi,28.659318,77.08216,Low,Resolved,2024-10-21
+CMP023,Amit Verma,Garbage Overflow,Overflowing garbage near hospital creating sanitation issues,South Delhi,28.489723,77.261632,Medium,In Progress,2024-11-05
+CMP024,Geetha Nair,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,North Delhi,28.693258,77.118717,Medium,In Progress,2024-11-05
+CMP025,Usha Rani,Traffic Issues,Speed breakers needed near school and hospital areas,Gurugram Border,28.475292,77.107421,Medium,Resolved,2024-11-20
+CMP026,Rekha Gupta,Potholes,Road surface completely broken with multiple potholes,Noida Border,28.5956,77.304316,Medium,Resolved,2024-11-20
+CMP027,Kiran Reddy,Potholes,Multiple potholes appeared after rain making road dangerous,South Delhi,28.478625,77.267229,High,Resolved,2024-12-05
+CMP028,Sunita Patel,Potholes,Road surface completely broken with multiple potholes,East Delhi,28.618542,77.287392,Low,Resolved,2024-12-20
+CMP029,Deepa Krishnan,Potholes,Large pothole on main road causing accidents and damaging vehicles,North Delhi,28.710186,77.104124,Low,Resolved,2024-12-20
+CMP030,Rahul Sharma,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",Rohini,28.728526,77.11495,High,In Progress,2024-12-20
+CMP031,Divya Sharma,Water Leakage,Underground pipe leakage flooding road and nearby houses,Rohini,28.719708,77.137763,High,Resolved,2024-12-20
+CMP032,Arjun Mehta,Potholes,Pothole near bus stop causing accidents for two-wheelers,East Delhi,28.614996,77.286108,Low,Pending,2025-01-04
+CMP033,Rajesh Pillai,Traffic Issues,Massive congestion near flyover daily during peak hours,North Delhi,28.686106,77.101572,Low,Pending,2025-01-04
+CMP034,Balu Naidu,Potholes,Multiple potholes appeared after rain making road dangerous,South Delhi,28.510254,77.240841,Medium,Resolved,2025-01-04
+CMP035,Arjun Mehta,Potholes,Road surface completely broken with multiple potholes,West Delhi,28.653957,77.06779,Medium,Resolved,2025-01-04
+CMP036,Mohan Das,Broken Streetlights,Park lights not working for a month causing safety concerns,West Delhi,28.657589,77.078767,High,Resolved,2025-01-19
+CMP037,Sunita Patel,Potholes,Road surface completely broken with multiple potholes,Dwarka,28.609261,77.063429,Medium,Resolved,2025-01-19
+CMP038,Anil Kumar,Garbage Overflow,Illegal garbage dumping happening near the park area,South Delhi,28.497705,77.258335,Medium,Resolved,2025-01-19
+CMP039,Usha Rani,Traffic Issues,No zebra crossing near school zone endangering students,Dwarka,28.583499,77.043527,Low,Resolved,2025-02-03
+CMP040,Sunita Patel,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,Gurugram Border,28.470313,77.102684,Low,In Progress,2025-02-03
+CMP041,Naveen Gowda,Garbage Overflow,Illegal garbage dumping happening near the park area,Gurugram Border,28.476218,77.08127,High,In Progress,2025-02-18
+CMP042,Priya Nair,Potholes,Large pothole on main road causing accidents and damaging vehicles,Gurugram Border,28.489541,77.106213,Medium,Resolved,2025-03-05
+CMP043,Ananya Bose,Broken Streetlights,Entire street dark at night due to non-functional streetlights,North Delhi,28.697442,77.087733,Low,Resolved,2025-03-05
+CMP044,Kavitha Srinivas,Garbage Overflow,Overflowing garbage near hospital creating sanitation issues,Gurugram Border,28.470387,77.07301,Medium,Pending,2025-03-05
+CMP045,Sunita Patel,Potholes,Deep crater on road near school zone causing safety hazard,Rohini,28.714198,77.11873,High,In Progress,2025-03-20
+CMP046,Suman Reddy,Water Leakage,Borewell water contaminated with sewage affecting residents,Dwarka,28.603305,77.061365,Medium,Resolved,2025-03-20
+CMP047,Suman Reddy,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",East Delhi,28.646448,77.309831,Low,In Progress,2025-04-04
+CMP048,Sanjay Kulkarni,Garbage Overflow,Illegal garbage dumping happening near the park area,Dwarka,28.603395,77.042469,Medium,In Progress,2025-04-04
+CMP049,Mohan Das,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,Rohini,28.743987,77.140744,Medium,Resolved,2025-04-19
+CMP050,Ravi Shankar,Garbage Overflow,"Garbage not collected for 5 days, overflowing near residential area",Central Delhi,28.662721,77.232153,Medium,Resolved,2025-05-04
+CMP051,Prasad Murthy,Broken Streetlights,Streetlight pole leaning dangerously after storm damage,Dwarka,28.583244,77.028777,Medium,Resolved,2025-05-04
+CMP052,Priya Nair,Broken Streetlights,Entire street dark at night due to non-functional streetlights,Gurugram Border,28.483246,77.071104,Medium,Resolved,2025-05-04
+CMP053,Ravi Shankar,Broken Streetlights,Park lights not working for a month causing safety concerns,New Delhi,28.611283,77.218142,Medium,Resolved,2025-05-19
+CMP054,Divya Sharma,Traffic Issues,Speed breakers needed near school and hospital areas,Central Delhi,28.631675,77.214742,Medium,Resolved,2025-06-03
+CMP055,Divya Sharma,Broken Streetlights,Streetlight near ATM and bank not working creating security risk,West Delhi,28.645369,77.068999,Medium,Resolved,2025-06-03
+CMP056,Venkat Rao,Water Leakage,Underground pipe leakage flooding road and nearby houses,Gurugram Border,28.482371,77.086336,Medium,Resolved,2025-06-18
+CMP057,Ravi Shankar,Garbage Overflow,Overflowing garbage near hospital creating sanitation issues,Rohini,28.735697,77.121566,Low,Resolved,2025-06-18
+CMP058,Chitra Menon,Garbage Overflow,Garbage bins not emptied for a week causing disease spread,Gurugram Border,28.503349,77.082155,Medium,Resolved,2025-06-18
+CMP059,Usha Rani,Traffic Issues,Vehicles parked illegally blocking road and creating traffic jam,Noida Border,28.580971,77.323725,Medium,Resolved,2025-07-03
+CMP060,Harish Babu,Traffic Issues,No zebra crossing near school zone endangering students,East Delhi,28.633754,77.288751,Low,Pending,2025-07-03
+CMP061,Meena Joshi,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,West Delhi,28.657712,77.075186,Low,Pending,2025-07-03
+CMP062,Sanjay Kulkarni,Water Leakage,Borewell water contaminated with sewage affecting residents,New Delhi,28.62789,77.191913,Medium,In Progress,2025-07-18
+CMP063,Usha Rani,Potholes,Large pothole on main road causing accidents and damaging vehicles,Rohini,28.728875,77.116159,Low,In Progress,2025-07-18
+CMP064,Rajesh Pillai,Potholes,Road surface completely broken with multiple potholes,Gurugram Border,28.488582,77.092296,High,Resolved,2025-07-18
+CMP065,Anil Kumar,Water Leakage,Borewell water contaminated with sewage affecting residents,Gurugram Border,28.493818,77.108002,Low,Resolved,2025-07-18
+CMP066,Meena Joshi,Water Leakage,Water meter broken and water continuously wasting,Gurugram Border,28.487837,77.076366,High,In Progress,2025-08-02
+CMP067,Sanjay Kulkarni,Garbage Overflow,Illegal garbage dumping happening near the park area,Central Delhi,28.660533,77.218152,Low,Resolved,2025-08-02
+CMP068,Meena Joshi,Traffic Issues,Traffic signal not working at major junction causing accidents,Central Delhi,28.63928,77.210734,Low,In Progress,2025-08-02
+CMP069,Ananya Bose,Potholes,Road surface completely broken with multiple potholes,Rohini,28.736858,77.134657,Medium,Resolved,2025-08-02
+CMP070,Harish Babu,Traffic Issues,Traffic signal not working at major junction causing accidents,West Delhi,28.664116,77.081779,Low,Resolved,2025-08-17
+CMP071,Divya Sharma,Water Leakage,Water meter broken and water continuously wasting,Noida Border,28.563536,77.31077,High,Resolved,2025-09-01
+CMP072,Geetha Nair,Water Leakage,Sewage water mixing with drinking water supply causing health risk,Gurugram Border,28.501995,77.105912,High,In Progress,2025-09-01
+CMP073,Suman Reddy,Water Leakage,Sewage water mixing with drinking water supply causing health risk,North Delhi,28.699654,77.109255,Low,Resolved,2025-09-01
+CMP074,Rahul Sharma,Water Leakage,Borewell water contaminated with sewage affecting residents,East Delhi,28.646629,77.298765,Medium,Resolved,2025-09-01
+CMP075,Arjun Mehta,Potholes,Deep crater on road near school zone causing safety hazard,Rohini,28.714528,77.124868,Medium,In Progress,2025-09-16
+CMP076,Geetha Nair,Water Leakage,Underground pipe leakage flooding road and nearby houses,Rohini,28.72023,77.144448,Medium,Resolved,2025-10-01
+CMP077,Naveen Gowda,Broken Streetlights,Entire street dark at night due to non-functional streetlights,North Delhi,28.714061,77.084583,Medium,Resolved,2025-10-01
+CMP078,Meena Joshi,Garbage Overflow,"Garbage not collected for 5 days, overflowing near residential area",North Delhi,28.714269,77.120484,Medium,Resolved,2025-10-01
+CMP079,Harish Babu,Garbage Overflow,Garbage bins not emptied for a week causing disease spread,Noida Border,28.590078,77.319259,High,Resolved,2025-10-16
+CMP080,Rahul Sharma,Potholes,Multiple potholes appeared after rain making road dangerous,Dwarka,28.578812,77.05029,Low,In Progress,2025-10-16
+CMP081,Sanjay Kulkarni,Water Leakage,Sewage water mixing with drinking water supply causing health risk,New Delhi,28.620994,77.227327,High,Pending,2025-10-31
+CMP082,Balu Naidu,Traffic Issues,Traffic signal not working at major junction causing accidents,West Delhi,28.634876,77.097099,Low,Resolved,2025-10-31
+CMP083,Rekha Gupta,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,North Delhi,28.697988,77.099635,Medium,Resolved,2025-10-31
+CMP084,Divya Sharma,Water Leakage,Sewage water mixing with drinking water supply causing health risk,Noida Border,28.567522,77.335132,High,In Progress,2025-11-15
+CMP085,Prasad Murthy,Traffic Issues,Vehicles parked illegally blocking road and creating traffic jam,Gurugram Border,28.508619,77.080803,Medium,In Progress,2025-11-15
+CMP086,Mohan Das,Potholes,Deep crater on road near school zone causing safety hazard,New Delhi,28.604636,77.223069,Low,Pending,2025-11-15
+CMP087,Venkat Rao,Potholes,Road surface completely broken with multiple potholes,New Delhi,28.618313,77.20416,Low,Pending,2025-11-15
+CMP088,Amit Verma,Broken Streetlights,Streetlight near ATM and bank not working creating security risk,Central Delhi,28.643514,77.232513,High,Resolved,2025-11-30
+CMP089,Geetha Nair,Garbage Overflow,Garbage bins not emptied for a week causing disease spread,West Delhi,28.659603,77.085743,Medium,In Progress,2025-11-30
+CMP090,Lakshmi Devi,Garbage Overflow,Garbage bins not emptied for a week causing disease spread,Noida Border,28.595017,77.300422,High,In Progress,2025-11-30
+CMP091,Mohan Das,Traffic Issues,No zebra crossing near school zone endangering students,Noida Border,28.585439,77.31045,Medium,In Progress,2025-12-15
+CMP092,Swathi Iyer,Garbage Overflow,Illegal garbage dumping happening near the park area,Central Delhi,28.642165,77.206522,High,Pending,2025-12-15
+CMP093,Lakshmi Devi,Broken Streetlights,Streetlight near ATM and bank not working creating security risk,East Delhi,28.615062,77.306944,Low,In Progress,2025-12-15
+CMP094,Priya Nair,Broken Streetlights,Three streetlights not working on main road creating safety issues at night,West Delhi,28.64265,77.080635,Low,Pending,2025-12-30
+CMP095,Balu Naidu,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",Gurugram Border,28.481685,77.107764,High,Resolved,2026-01-14
+CMP096,Prasad Murthy,Potholes,Deep crater on road near school zone causing safety hazard,Noida Border,28.582449,77.310328,Low,In Progress,2026-01-29
+CMP097,Lakshmi Devi,Potholes,Multiple potholes appeared after rain making road dangerous,South Delhi,28.492228,77.241063,High,In Progress,2026-01-29
+CMP098,Chitra Menon,Water Leakage,Borewell water contaminated with sewage affecting residents,South Delhi,28.515957,77.242838,Medium,In Progress,2026-01-29
+CMP099,Chitra Menon,Broken Streetlights,Streetlight near ATM and bank not working creating security risk,Gurugram Border,28.485215,77.10634,Low,In Progress,2026-02-13
+CMP100,Amit Verma,Garbage Overflow,Municipal bin overflowing causing health hazard and bad smell,North Delhi,28.708485,77.112104,Low,Pending,2026-02-13
+CMP101,Lakshmi Devi,Potholes,Road surface completely broken with multiple potholes,West Delhi,28.637753,77.069203,Medium,In Progress,2026-02-28
+CMP102,Suman Reddy,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",North Delhi,28.693359,77.110778,High,In Progress,2026-02-28
+CMP103,Naveen Gowda,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",New Delhi,28.620347,77.226347,Medium,In Progress,2026-03-15
+CMP104,Divya Sharma,Potholes,Large pothole on main road causing accidents and damaging vehicles,East Delhi,28.643736,77.310465,High,In Progress,2026-03-15
+CMP105,Suresh Kumar,Water Leakage,Underground pipe leakage flooding road and nearby houses,New Delhi,28.630748,77.206566,Medium,In Progress,2026-03-15
+CMP106,Rahul Sharma,Water Leakage,Underground pipe leakage flooding road and nearby houses,Noida Border,28.566518,77.298294,High,In Progress,2026-03-30
+CMP107,Harish Babu,Traffic Issues,Speed breakers needed near school and hospital areas,South Delhi,28.485357,77.265072,Medium,Resolved,2026-03-30
+CMP108,Mohan Das,Garbage Overflow,Garbage bins not emptied for a week causing disease spread,Central Delhi,28.65295,77.227824,Medium,Pending,2026-03-30
+CMP109,Ananya Bose,Water Leakage,"Water pipe burst near bus stop, water wasting and road waterlogged",Central Delhi,28.63716,77.220713,Medium,Pending,2026-03-30
+CMP110,Ravi Shankar,Broken Streetlights,Park lights not working for a month causing safety concerns,Dwarka,28.598905,77.060309,Medium,Pending,2026-04-14
+CMP111,Rekha Gupta,Broken Streetlights,Streetlight pole leaning dangerously after storm damage,Gurugram Border,28.471468,77.073522,High,In Progress,2026-04-14
+CMP112,Venkat Rao,Traffic Issues,Vehicles parked illegally blocking road and creating traffic jam,Gurugram Border,28.502997,77.070046,Medium,Pending,2026-04-14
+CMP113,Lakshmi Devi,Potholes,Multiple potholes appeared after rain making road dangerous,New Delhi,28.624158,77.214016,High,Pending,2026-04-29
+CMP114,Lakshmi Devi,Potholes,Pothole near bus stop causing accidents for two-wheelers,Noida Border,28.598534,77.316088,Low,In Progress,2026-04-29
+CMP115,Sunita Patel,Garbage Overflow,"Garbage not collected for 5 days, overflowing near residential area",Gurugram Border,28.470547,77.08632,Medium,Pending,2026-04-29
+CMP116,Meena Joshi,Broken Streetlights,Park lights not working for a month causing safety concerns,Noida Border,28.600606,77.308374,Low,Resolved,2026-05-14
+CMP117,Kiran Reddy,Traffic Issues,Speed breakers needed near school and hospital areas,Noida Border,28.585351,77.312043,Low,In Progress,2026-05-14
+CMP118,khushi,Potholes,dvvfhgygfyerhuefegfdsjh,Central Delhi,28.6139,77.209,High,Pending,2026-05-24
+CMP119,khushi,Potholes,ggrettrju,Central Delhi,28.6139,77.209,High,Pending,2026-05-24
+CMP118,karan,Potholes,jfdfgh,Central Delhi,28.6139,77.209,High,Pending,2026-05-24
+CMP118,bnm,Potholes,jhgf,Central Delhi,28.6139,77.209,High,Pending,2026-05-24
+CMP118,rahul,Broken Streetlights,street lights are broken,East Delhi,28.63,77.17,Medium,Pending,2026-05-20
+CMP118,meera,Potholes,sdfgh,Central Delhi,28.6139,77.209,High,Pending,2026-05-25
